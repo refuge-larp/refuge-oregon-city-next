@@ -1,6 +1,10 @@
 /* Chapter-specific content layout; shared colors and type stay in refuge-theme. */
 .hub-grid>:is(.help-column,.events-panel,.chapters-panel){align-self:stretch}
 .events-panel>.preview-note+#event-list,.library-grid>div>p+.link-list{margin-block-start:1rem}
+/* Paint the circle separately so the button's corners still receive clicks. */
+#photo-dialog .lb-btn{isolation:isolate;background:transparent;border:0;border-radius:0}
+#photo-dialog .lb-btn::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:rgba(20,32,28,.9);border:1px solid rgba(255,255,255,.6);border-radius:50%}
+@media(forced-colors:active){#photo-dialog .lb-btn::before{background:ButtonFace;border-color:ButtonText}#photo-dialog .lb-btn{color:ButtonText}}
 .chapter-contacts{margin-block-start:24px;padding:24px;min-width:0}
 .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px}
 .contact-grid article{display:flex;flex-direction:column;min-width:0}
