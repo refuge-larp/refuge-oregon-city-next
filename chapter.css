@@ -1,5 +1,6 @@
 /* Chapter-specific content layout; shared colors and type stay in refuge-theme. */
 .hub-grid>:is(.help-column,.events-panel,.chapters-panel){align-self:stretch}
+.events-panel>.preview-note+#event-list,.library-grid>div>p+.link-list{margin-block-start:1rem}
 .chapter-contacts{margin-block-start:24px;padding:24px;min-width:0}
 .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px}
 .contact-grid article{display:flex;flex-direction:column;min-width:0}
